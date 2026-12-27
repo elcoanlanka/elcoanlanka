@@ -1,22 +1,38 @@
-<h1 align="center">Tharindu Madushan</h1><p align="center">
+<h1 align="center">Tharindu Madushan</h1>
+
+<p align="center">
   <strong>Embedded Systems &amp; IoT Engineer</strong>
-</p><p align="center">
-  <a href="https://www.linkedin.com/in/avtmadushan/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:info@elcoanlanka.lk">Email me</a> &nbsp;·&nbsp;
-  <a href="https://github.com/elcoanlanka?tab=repositories">Repositories</a>
-</p>I design PCBs, write low-power firmware, and connect sensors to the cloud for industrial monitoring.
-Embedded stack
-Layer	Technologies
-PCB design	KiCad, EasyEDA Pro
-Microcontrollers	ESP32, STM32, CH32
-Firmware	C++, FreeRTOS, Arduino
-Interfaces	I²C, SPI, UART, RS-485
-IoT stack
-Layer	Technologies
-Connectivity	Wi-Fi, 4G LTE
-Protocols	MQTT, Modbus RTU
-Cloud	AWS IoT Core, Lambda, S3
-Data	TimescaleDB, PostgreSQL, Redis, RabbitMQ
-Dashboards & APIs	TypeScript, NestJS, Next.js, React
-Current project
-I'm building a cold-chain monitoring system. A battery-powered temperature logger sends readings over Wi-Fi or 4G. The dashboard helps teams review temperature history and spot devices that have stopped reporting.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/avtmadushan/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggc3Ryb2tlPSIjNjBiYWZmIiBzdHJva2Utd2lkdGg9IjMuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNCAxMHYxME00IDR2LjFNMTAgMTB2MTBNMTAgMTRjMC02IDEwLTYgMTAgMHY2Ii8%2BPC9zdmc%2B" alt="LinkedIn" height="25"></a>
+  <a href="mailto:info@elcoanlanka.lk"><img src="https://img.shields.io/badge/Email%20me-161b22?style=flat-square&amp;logo=gmail&amp;logoColor=ff786d" alt="Email me" height="25"></a>
+  <a href="https://github.com/elcoanlanka?tab=repositories"><img src="https://img.shields.io/badge/Repositories-161b22?style=flat-square&amp;logo=github&amp;logoColor=ffffff" alt="Repositories" height="25"></a>
+</p>
+
+I design PCBs, write low-power firmware, and connect sensors to the cloud for industrial monitoring.
+
+## ⚙️ Embedded stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **PCB design** | <img src="https://img.shields.io/badge/KiCad-161b22?style=flat-square&amp;logo=kicad&amp;logoColor=77afff" alt="KiCad" height="25"> <img src="https://img.shields.io/badge/EasyEDA%20Pro-161b22?style=flat-square&amp;logo=easyeda&amp;logoColor=50baff" alt="EasyEDA Pro" height="25"> |
+| **Microcontrollers** | <img src="https://img.shields.io/badge/ESP32-161b22?style=flat-square&amp;logo=espressif&amp;logoColor=ff625e" alt="ESP32" height="25"> <img src="https://img.shields.io/badge/STM32-161b22?style=flat-square&amp;logo=stmicroelectronics&amp;logoColor=77d3ff" alt="STM32" height="25"> <img src="https://img.shields.io/badge/CH32-161b22?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggc3Ryb2tlPSIjOThiYWZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTUgNWgxNHYxNEg1eiBNOSA5aDZ2Nkg5eiBNOCAydjNtOC0zdjNNOCAxOXYzbTgtM3YzTTIgOGgzbS0zIDhoM20xNC04aDNtLTMgOGgzIi8%2BPC9zdmc%2B" alt="CH32" height="25"> |
+| **Firmware** | <img src="https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&amp;logo=cplusplus&amp;logoColor=68aeff" alt="C++" height="25"> <img src="https://img.shields.io/badge/FreeRTOS-161b22?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggc3Ryb2tlPSIjOTFkODg1IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTIgN2wxMC01IDEwIDUtMTAgNXogTTIgMTJsMTAgNSAxMC01TTIgMTdsMTAgNSAxMC01Ii8%2BPC9zdmc%2B" alt="FreeRTOS" height="25"> <img src="https://img.shields.io/badge/Arduino-161b22?style=flat-square&amp;logo=arduino&amp;logoColor=42d4cc" alt="Arduino" height="25"> |
+| **Interfaces** | <img src="https://img.shields.io/badge/I%C2%B2C-161b22?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggc3Ryb2tlPSIjZjdiNTU0IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTIgOGgyME0yIDE2aDIwTTcgNXY2bTEwIDJ2NiIvPjwvc3ZnPg%3D%3D" alt="I²C" height="25"> <img src="https://img.shields.io/badge/SPI-161b22?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggc3Ryb2tlPSIjZjdiNTU0IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTIgNmgyME0yIDEyaDIwTTIgMThoMjBNMTYgM2w0IDMtNCAzTTggMTVsLTQgMyA0IDMiLz48L3N2Zz4%3D" alt="SPI" height="25"> <img src="https://img.shields.io/badge/UART-161b22?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggc3Ryb2tlPSIjZjdiNTU0IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTMgOGgxOGwtNS01TTIxIDE2SDNsNSA1Ii8%2BPC9zdmc%2B" alt="UART" height="25"> <img src="https://img.shields.io/badge/RS--485-161b22?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggc3Ryb2tlPSIjZjdiNTU0IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTIgNWg1bDEwIDE0aDVNMiAxOWg1TDE3IDVoNSIvPjwvc3ZnPg%3D%3D" alt="RS-485" height="25"> |
+
+## ☁️ IoT stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Connectivity** | <img src="https://img.shields.io/badge/Wi--Fi-161b22?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggc3Ryb2tlPSIjNjBjNmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTIgOHExMC0xMCAyMCAwTTUgMTJxNy03IDE0IDBNOCAxNnE0LTQgOCAwTTEyIDIwaC4xIi8%2BPC9zdmc%2B" alt="Wi-Fi" height="25"> <img src="https://img.shields.io/badge/4G%20LTE-161b22?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggc3Ryb2tlPSIjNjBjNmZmIiBzdHJva2Utd2lkdGg9IjMuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIiBkPSJNMyAyMHYtM201IDN2LTdtNSA3VjltNSAxMVY0Ii8%2BPC9zdmc%2B" alt="4G LTE" height="25"> |
+| **Protocols** | <img src="https://img.shields.io/badge/MQTT-161b22?style=flat-square&amp;logo=mqtt&amp;logoColor=d998ff" alt="MQTT" height="25"> <img src="https://img.shields.io/badge/Modbus%20RTU-161b22?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggc3Ryb2tlPSIjZDk5OGZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTkgMmg2djZIOXpNMTIgOHY0TTUgMTZ2LTRoMTR2NE0yIDE2aDZ2Nkgyek0xNiAxNmg2djZoLTZ6Ii8%2BPC9zdmc%2B" alt="Modbus RTU" height="25"> |
+| **Cloud** | <img src="https://img.shields.io/badge/AWS%20IoT%20Core-161b22?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggc3Ryb2tlPSIjZmZiOTQzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTYgMThhNSA1IDAgMCAxIDAtMTAgNyA3IDAgMCAxIDEzIDIgNCA0IDAgMCAxIDAgOE05IDE0cTMtMyA2IDBNMTIgMTh2MyIvPjwvc3ZnPg%3D%3D" alt="AWS IoT Core" height="25"> <img src="https://img.shields.io/badge/Lambda-161b22?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggc3Ryb2tlPSIjZmZiOTQzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTQgM2g2bDggMTdoNE00IDIwbDctMTQiLz48L3N2Zz4%3D" alt="Lambda" height="25"> <img src="https://img.shields.io/badge/S3-161b22?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggc3Ryb2tlPSIjZmZiOTQzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTMgN2w5LTUgOSA1LTkgNXpNMyA3djEwbDkgNSA5LTVWN00xMiAxMnYxMCIvPjwvc3ZnPg%3D%3D" alt="S3" height="25"> |
+| **Data** | <img src="https://img.shields.io/badge/TimescaleDB-161b22?style=flat-square&amp;logo=timescale&amp;logoColor=ffcd47" alt="TimescaleDB" height="25"> <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&amp;logo=postgresql&amp;logoColor=8dbfeb" alt="PostgreSQL" height="25"> <img src="https://img.shields.io/badge/Redis-161b22?style=flat-square&amp;logo=redis&amp;logoColor=ff6666" alt="Redis" height="25"> <img src="https://img.shields.io/badge/RabbitMQ-161b22?style=flat-square&amp;logo=rabbitmq&amp;logoColor=ff934d" alt="RabbitMQ" height="25"> |
+| **Dashboards & APIs** | <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&amp;logo=typescript&amp;logoColor=66b3ff" alt="TypeScript" height="25"> <img src="https://img.shields.io/badge/NestJS-161b22?style=flat-square&amp;logo=nestjs&amp;logoColor=ff5478" alt="NestJS" height="25"> <img src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&amp;logo=nextdotjs&amp;logoColor=ffffff" alt="Next.js" height="25"> <img src="https://img.shields.io/badge/React-161b22?style=flat-square&amp;logo=react&amp;logoColor=61dafb" alt="React" height="25"> |
+
+## 🌡️ Current project
+
+I'm building a **cold-chain monitoring system**. A battery-powered temperature logger sends readings over Wi-Fi or 4G. The dashboard helps teams review temperature history and spot devices that have stopped reporting.
+
+<!-- Brand icons from https://simpleicons.org/ (CC0). Interface symbols drawn for this profile. -->
